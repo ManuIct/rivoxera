@@ -1,0 +1,6 @@
+Foto delle auto: auto1.jpg ... auto8.jpg (anche .png o .webp). Stesso nome = foto sostituita.
+1 Audi RS6, 2 BMW X5, 3 Tesla, 4 Mercedes, 5 Porsche, 7 VW ID.4, 8 Alfa Giulia.
+La slideshow hero usa le foto realistiche hero-road.jpg, hero-sport.jpg e
+hero-showroom.jpg. Le foto auto1.jpg ... auto8.jpg restano nelle schede catalogo.
+Per rimettere la Range Rover: aggiungi auto6.jpg e la riga nell'elenco CARS di script.js.
+Le frecce dell'hero scorrono le foto della lista SL in script.js (funzionano anche con tastiera e swipe).

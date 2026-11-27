@@ -1,0 +1,347 @@
+<!doctype html>
+<html lang="it">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Rivoxera Motors | Concessionaria</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="loader" id="loader">
+      <span>RIVOXERA<b>MOTORS</b></span
+      ><i class="bar"></i>
+    </div>
+    <div class="cursor" id="cursor"></div>
+    <div class="progress" id="progress"></div>
+
+    <header class="nav" id="nav">
+      <a href="#home" class="logo">RIVOXERA<b>MOTORS</b></a>
+      <nav>
+        <a href="#auto">Auto</a><a href="#perche">Perché noi</a
+        ><a href="#finanziamento">Finanziamento</a><a href="#servizi">Servizi</a
+        ><a href="#faq">FAQ</a>
+      </nav>
+      <button
+        class="menu-toggle"
+        id="menuToggle"
+        aria-label="Apri menu"
+        aria-expanded="false"
+      >
+        <span></span><span></span><span></span>
+      </button>
+      <a href="#contatti" class="btn small">Prenota prova</a>
+    </header>
+
+    <section class="hero" id="home">
+      <div class="slides" id="slides"></div>
+      <div class="hero-text">
+        <p class="tag">Nuovo &amp; Usato garantito</p>
+        <h1>
+          <span class="line"><span>Senti il motore,</span></span
+          ><span class="line"><span class="red">vivi la strada</span></span>
+        </h1>
+        <p class="sub">
+          Oltre 200 vetture selezionate, permute valutate in 24 ore e
+          finanziamenti su misura. Scopri le auto in pronta consegna.
+        </p>
+        <div class="cta">
+          <a href="#auto" class="btn">Scopri le auto</a
+          ><a href="#finanziamento" class="btn ghost">Calcola la rata</a>
+        </div>
+      </div>
+      <div class="slide-info" id="slideInfo"></div>
+      <div class="slide-ctrl">
+        <button class="arrow" id="prev" aria-label="Foto precedente">
+          &#8249;</button
+        ><span id="count">1 / 1</span
+        ><button class="arrow" id="next" aria-label="Foto successiva">
+          &#8250;
+        </button>
+      </div>
+      <div class="scroll">Scorri ↓</div>
+    </section>
+
+    <div class="marquee">
+      <div class="track">
+        <span>AUDI</span><span>BMW</span><span>MERCEDES</span
+        ><span>PORSCHE</span><span>TESLA</span><span>FERRARI</span
+        ><span>VOLKSWAGEN</span><span>FORD</span> <span>AUDI</span
+        ><span>BMW</span><span>MERCEDES</span><span>PORSCHE</span
+        ><span>TESLA</span><span>FERRARI</span><span>VOLKSWAGEN</span
+        ><span>FORD</span>
+      </div>
+    </div>
+
+    <div class="bigtext" id="bigtext">
+      RIVOXERA · MOTORS · RIVOXERA · MOTORS
+    </div>
+
+    <section class="section" id="auto">
+      <h2 class="title rv">Le nostre <span class="red">auto</span></h2>
+      <div class="catalog-tools rv">
+        <label class="searchbox"
+          ><span aria-hidden="true">⌕</span
+          ><input
+            id="carSearch"
+            type="search"
+            placeholder="Cerca marca, modello o alimentazione"
+            aria-label="Cerca auto"
+          /><kbd>/</kbd></label
+        >
+        <label class="sortbox"
+          ><span>Ordina</span
+          ><select id="sortCars" aria-label="Ordina auto">
+            <option value="featured">In evidenza</option>
+            <option value="price-asc">Prezzo crescente</option>
+            <option value="price-desc">Prezzo decrescente</option>
+            <option value="year-desc">Anno più recente</option>
+          </select></label
+        >
+        <button class="fav-filter" id="favOnly" aria-pressed="false">
+          ♡ <span>Preferite</span> <b id="favCount">0</b>
+        </button>
+      </div>
+      <div class="filters rv" id="filters"></div>
+      <div class="grid" id="grid"></div>
+      <p class="empty-state" id="emptyState" hidden>
+        Nessuna auto trovata. Prova a cambiare ricerca o filtri.
+      </p>
+      <aside class="compare-tray" id="compareTray" hidden aria-live="polite">
+        <div>
+          <b><span id="compareCount">0</span> auto selezionate</b
+          ><span class="compare-names" id="compareNames"></span>
+        </div>
+        <div class="compare-actions">
+          <button class="btn ghost" id="clearCompare">Svuota</button
+          ><button class="btn" id="openCompare" disabled>Confronta</button>
+        </div>
+      </aside>
+    </section>
+
+    <section class="stats">
+      <div class="rv"><b data-n="1200">0</b><span>Auto vendute</span></div>
+      <div class="rv"><b data-n="25">0</b><span>Anni di esperienza</span></div>
+      <div class="rv">
+        <b data-n="98">0</b><span>% clienti soddisfatti</span>
+      </div>
+      <div class="rv"><b data-n="200">0</b><span>Auto in sede</span></div>
+    </section>
+
+    <section class="section" id="perche">
+      <h2 class="title rv">
+        Perché scegliere <span class="red">Rivoxera</span>
+      </h2>
+      <div class="why">
+        <article class="rv tilt">
+          <em>01</em>
+          <h3>Auto certificate</h3>
+          <p>
+            Ogni vettura passa 120 controlli tecnici e arriva con chilometraggio
+            garantito.
+          </p>
+        </article>
+        <article class="rv tilt">
+          <em>02</em>
+          <h3>Prezzi trasparenti</h3>
+          <p>
+            Nessun costo nascosto: il prezzo che vedi è quello che paghi,
+            passaggio incluso.
+          </p>
+        </article>
+        <article class="rv tilt">
+          <em>03</em>
+          <h3>Permuta in 24 ore</h3>
+          <p>
+            Valutiamo la tua auto usata gratuitamente e subito, anche senza
+            acquistare.
+          </p>
+        </article>
+        <article class="rv tilt">
+          <em>04</em>
+          <h3>Consegna a casa</h3>
+          <p>
+            Ti portiamo l'auto dove vuoi in tutta Italia, pronta da guidare.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" id="finanziamento">
+      <h2 class="title rv">Calcola la tua <span class="red">rata</span></h2>
+      <div class="calc rv">
+        <div>
+          <label class="calc-car-label"
+            >Scegli un'auto
+            <select id="calcAuto">
+              <option value="">Prezzo personalizzato</option>
+            </select></label
+          >
+          <label>Prezzo dell'auto <output id="oPrezzo"></output></label
+          ><input
+            type="range"
+            id="prezzo"
+            min="5000"
+            max="150000"
+            step="500"
+            value="30000"
+          />
+          <label>L'anticipo <output id="oAnt"></output></label
+          ><input
+            type="range"
+            id="anticipo"
+            min="0"
+            max="50000"
+            step="500"
+            value="5000"
+          />
+          <label>la durata <output id="oMesi"></output></label
+          ><input
+            type="range"
+            id="mesi"
+            min="12"
+            max="84"
+            step="12"
+            value="48"
+          />
+        </div>
+        <div class="result">
+          <span>La rata mensile stimata</span><b id="rata">€ 0</b
+          ><small>TAN indicativo 5,9% — non vincolante</small>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="servizi">
+      <h2 class="title rv">I nostri <span class="red">servizi</span></h2>
+      <div class="services">
+        <article class="rv tilt">
+          <i>🔧</i>
+          <h3>Assistenza</h3>
+          <p>Officina autorizzata, tagliandi e ricambi originali.</p>
+        </article>
+        <article class="rv tilt">
+          <i>🔄</i>
+          <h3>Permuta</h3>
+          <p>Valutazione gratuita della tua auto in 24 ore.</p>
+        </article>
+        <article class="rv tilt">
+          <i>🛡️</i>
+          <h3>Garanzia</h3>
+          <p>Fino a 36 mesi su tutte le auto usate certificate.</p>
+        </article>
+        <article class="rv tilt">
+          <i>🚚</i>
+          <h3>Consegna</h3>
+          <p>Ti portiamo l'auto direttamente a casa.</p>
+        </article>
+        <article class="rv tilt">
+          <i>💳</i>
+          <h3>Finanziamenti</h3>
+          <p>Rate su misura, anche senza anticipo.</p>
+        </article>
+        <article class="rv tilt">
+          <i>🚘</i>
+          <h3>Noleggio lungo termine</h3>
+          <p>Tutto incluso: assicurazione, bollo e manutenzione.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" id="recensioni">
+      <h2 class="title rv">Dicono di <span class="red">noi</span></h2>
+      <div class="reviews rv" id="reviews">
+        <blockquote class="on">
+          “Ho comprato la mia BMW in due giorni. Staff gentilissimo e zero
+          sorprese sul prezzo.”<cite>— Marco R., Bari</cite>
+        </blockquote>
+        <blockquote>
+          “Permuta valutata benissimo e consegna a domicilio.
+          Consigliatissimi!”<cite>— Giulia S., Lecce</cite>
+        </blockquote>
+        <blockquote>
+          “Finanziamento chiaro e veloce. La Tesla è perfetta, grazie
+          Rivoxera.”<cite>— Antonio P., Taranto</cite>
+        </blockquote>
+        <div class="dots" id="rdots"></div>
+      </div>
+    </section>
+
+    <section class="section" id="faq">
+      <h2 class="title rv">Domande <span class="red">frequenti</span></h2>
+      <div class="faq rv">
+        <details>
+          <summary>Posso provare l'auto prima di comprarla?</summary>
+          <p>Sì, prenota una prova su strada gratuita dal modulo qui sotto.</p>
+        </details>
+        <details>
+          <summary>Accettate la permuta?</summary>
+          <p>
+            Certo. Valutiamo la tua auto in 24 ore e il valore si scala dal
+            prezzo.
+          </p>
+        </details>
+        <details>
+          <summary>Le auto usate hanno garanzia?</summary>
+          <p>Sì, fino a 36 mesi con controllo dei chilometri certificato.</p>
+        </details>
+        <details>
+          <summary>Si può finanziare senza anticipo?</summary>
+          <p>
+            Sì, valutiamo la tua situazione e proponiamo la rata più adatta.
+          </p>
+        </details>
+      </div>
+    </section>
+
+    <section class="section" id="contatti">
+      <h2 class="title rv">Prenota una <span class="red">prova</span></h2>
+      <form class="form rv" id="form">
+        <input required placeholder="Nome e cognome" /><input
+          required
+          type="email"
+          placeholder="Email"
+        />
+        <input placeholder="Telefono" /><select id="selAuto"></select>
+        <textarea rows="4" placeholder="Messaggio"></textarea>
+        <button class="btn" type="submit">Invia richiesta</button>
+        <p class="ok" id="ok">Grazie! Ti ricontatteremo a breve.</p>
+      </form>
+    </section>
+
+    <footer>© 2026 DevCapt — Via dei Motori 999, Bitonto (BA)</footer>
+
+    <div class="modal" id="modal">
+      <div class="box">
+        <button class="close" id="close">✕</button>
+        <div class="mimg" id="mImg"></div>
+        <div class="minfo">
+          <h3 id="mName"></h3>
+          <p class="price" id="mPrice"></p>
+          <ul id="mSpecs"></ul>
+          <a href="#contatti" class="btn" id="mBtn">Richiedi informazioni</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="compare-modal" id="compareModal" aria-hidden="true">
+      <div
+        class="compare-dialog"
+        role="dialog"
+        aria-modal="true"
+        aria-labelledby="compareTitle"
+      >
+        <button class="close" id="closeCompare" aria-label="Chiudi confronto">
+          ×
+        </button>
+        <h2 id="compareTitle">Confronta le auto</h2>
+        <div class="compare-table-wrap" id="compareTable"></div>
+      </div>
+    </div>
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+    <script src="script.js"></script>
+    
+  </body>
+</html>
